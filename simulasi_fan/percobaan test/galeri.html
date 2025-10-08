@@ -1,0 +1,293 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Bootstrap demo</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+     <!-- Bootstrap Icons -->
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.10.5/font/bootstrap-icons.css"
+      rel="stylesheet"
+    />
+    <!-- Font Awesome -->
+    <link
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"
+      rel="stylesheet"
+    />
+    <!-- AOS (Animate On Scroll) CSS -->
+    <link
+      href="https://cdn.jsdelivr.net/npm/aos@2.3.4/dist/aos.css"
+      rel="stylesheet"
+    />
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.1/font/bootstrap-icons.min.css">
+  </head>
+  <body>
+<nav class="navbar bg-body-tertiary border-dark shadow fw-bold">
+  <div class="container-fluid">
+    <a class="navbar-brand" href="#">
+      <img src="https://website-sekolah-flame.vercel.app/_nuxt/logosmk.DEijvuHf.png" alt="Logo" width="30" height="24" class="d-inline-block align-text-top">
+      SMKN 4 TASIKMALAYA
+    </a>
+  </div>
+</nav>
+
+<nav class="navbar navbar-expand-lg bg-body-tertiary border border-dark rounded fw-bold mx-3 my-3 nav-underline">
+  <div class="container-fluid">
+    <a class="navbar-brand" href="#">Navbar</a>
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNavAltMarkup" aria-controls="navbarNavAltMarkup" aria-expanded="false" aria-label="Toggle navigation">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+    <div class="collapse navbar-collapse" id="navbarNavAltMarkup">
+      <div class="navbar-nav mx-auto">
+        <a class="nav-link " aria-current="page" href="index.html">Home</a>
+        <a class="nav-link" aria-current="page" href="Organisasi.html">Organisasi</a>
+        <a class="nav-link" href="eskul.html">Ekstrakulikuler</a>
+        <a class="nav-link active" href="galeri.html">Galeri</a>
+        <li class="nav-item dropdown ">
+          <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+            profil
+          </a>
+          <ul class="dropdown-menu">
+            <li><a class="dropdown-item" href="Sejarah.html">Sejarah</a></li>
+            <li><a class="dropdown-item" href="VIsi_Misi.html">Visi Misi</a></li>
+            <li><a class="dropdown-item" href="Identitas_sekolah.html">Identitas Sekolah</a></li>
+            <li><a class="dropdown-item" href="Kepala_sekolah.html">Kepala Sekolah</a></li>
+          </ul>
+        </li>
+      </ul>
+      </div>
+    </div>
+  </div>
+</nav>
+   
+    <style>
+
+
+      /* Gallery Container */
+      .gallery-container {
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+        gap: 15px;
+        margin-bottom: 40px;
+      }
+
+      .gallery-img {
+        width: 100%;
+        height: 200px;
+        object-fit: cover;
+        border-radius: 8px;
+        cursor: pointer;
+        transition: transform 0.3s ease, box-shadow 0.3s ease;
+      }
+
+      .gallery-img:hover {
+        transform: scale(1.05);
+        box-shadow: 0 8px 20px rgba(0, 0, 0, 0.3);
+      }
+    </style>
+  </head>
+  <body>
+
+    <!-- Konten Galeri -->
+    <div class="container">
+      <h2
+        class="mb-3 text-center text-primary fw-bold"
+        data-aos="fade-down"
+        data-aos-duration="800"
+      >
+        Upacara Peringatan HUT RI Ke-79
+      </h2>
+      <div class="gallery-container">
+        <img
+          src="https://smkn4tsm-frida.vercel.app/_nuxt/hutri1.CK4XGipI.png"
+          alt="HUT RI 1"
+          class="gallery-img"
+          data-aos="fade-up"
+        />
+        <img
+          src="https://smkn4tsm-frida.vercel.app/_nuxt/hutri2.Dr4W2jiX.png"
+          alt="HUT RI 2"
+          class="gallery-img"
+          data-aos="fade-up"
+          data-aos-delay="100"
+        />
+        <img
+          src="https://smkn4tsm-frida.vercel.app/_nuxt/hutri3.CGkDK8sb.png"
+          alt="HUT RI 3"
+          class="gallery-img"
+          data-aos="fade-up"
+          data-aos-delay="200"
+        />
+        <img
+          src="https://smkn4tsm-frida.vercel.app/_nuxt/hutri4.n3LONpmG.png"
+          alt="HUT RI 4"
+          class="gallery-img"
+          data-aos="fade-up"
+          data-aos-delay="300"
+        />
+        <img
+          src="https://smkn4tsm-frida.vercel.app/_nuxt/hutri5.DKAQINHm.png"
+          alt="HUT RI 5"
+          class="gallery-img"
+          data-aos="fade-up"
+          data-aos-delay="400"
+        />
+        <img
+          src="https://smkn4tsm-frida.vercel.app/_nuxt/hutri6.BZtxtdzV.png"
+          alt="HUT RI 6"
+          class="gallery-img"
+          data-aos="fade-up"
+          data-aos-delay="500"
+        />
+      </div>
+
+      <h2
+        class="mb-3 text-primary fw-bold mt-5 text-center"
+        data-aos="fade-down"
+      >
+        MPLS 2024
+      </h2>
+      <div class="gallery-container">
+        <div class="row">
+            <div class="col-lg-3">  
+        <img
+          src="https://smkn4tsm-frida.vercel.app/_nuxt/mpls1.DwNqnuoX.png"
+          alt="MPLS 1"
+          class="gallery-img"
+          data-aos="fade-right"
+        /></div>
+            <div class="col-lg-3">
+        <img
+          src="https://smkn4tsm-frida.vercel.app/_nuxt/mpls2.CmrH-vUm.png"
+          alt="MPLS 2"
+          class="gallery-img"
+          data-aos="fade-right"
+          data-aos-delay="100"
+        /></div>
+            <div class="col-lg-3">
+        <img
+          src="https://smkn4tsm-frida.vercel.app/_nuxt/mpls3.0JPABGZy.png"
+          alt="MPLS 3"
+          class="gallery-img"
+          data-aos="fade-right"
+          data-aos-delay="200"
+        /></div>
+            <div class="col-lg-3">
+        <img
+          src="https://smkn4tsm-frida.vercel.app/_nuxt/mpls4.xmNFJ_Sf.png"
+          alt="MPLS 4"
+          class="gallery-img"
+          data-aos="fade-right"
+          data-aos-delay="300"
+        /></div>
+            <div class="col-lg-3 mt-2">  
+        <img
+          src="https://smkn4tsm-frida.vercel.app/_nuxt/mpls5.iNSKAfZF.png"
+          alt="MPLS 5"
+          class="gallery-img"
+          data-aos="fade-right"
+          data-aos-delay="400"
+        /></div>
+            <div class="col-lg-3 mt-2">   
+        <img
+          src="https://smkn4tsm-frida.vercel.app/_nuxt/mpls6.DOLfeuAS.png"
+          alt="MPLS 6"
+          class="gallery-img"
+          data-aos="fade-right"
+          data-aos-delay="500"/>
+        </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Footer -->
+    <footer>
+      <div class="container">
+        <div class="row">
+          <div class="col-md-6">
+            <h5>Alamat</h5>
+            <p>
+              SMKN 4 Tasikmalaya<br />
+              Jl. Depok, Sukamenak, Purbaratu, Kota Tasikmalaya, Jawa Barat
+              46196
+            </p>
+            <iframe
+              src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3957.213116362029!2d108.25189907500041!3d-7.329945292678408!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x2e6f59eeb6bda36f%3A0xa9e724a275da6c2d!2sSMK%20Negeri%204%20Tasikmalaya!5e0!3m2!1sid!2sid!4v1758345717334!5m2!1sid!2sid"
+              width="100%"
+              height="200"
+              style="border: 0"
+              loading="lazy"
+            ></iframe>
+          </div>
+
+          <div class="col-md-3 mb-4">
+            <h5>Media Sosial</h5>
+            <a
+              href="https://www.youtube.com/channel/UCHKHj5jVQYjUAbD3rMqMJhQ"
+              target="_blank"
+              class="text-white d-block mb-2"
+              ><i class="bi bi-youtube"></i> YouTube</a
+            >
+            <a
+              href="https://www.facebook.com/SMKN4TasikmalayaOfficial"
+              target="_blank"
+              class="text-white d-block mb-2"
+              ><i class="bi bi-facebook"></i> Facebook</a
+            >
+            <a
+              href="https://www.instagram.com/smkn4tasikmalaya/"
+              target="_blank"
+              class="text-white d-block mb-2"
+              ><i class="bi bi-instagram"></i> Instagram</a
+            >
+            <a
+              href="https://www.tiktok.com/@smkn4tasikmalaya"
+              target="_blank"
+              class="text-white d-block mb-2"
+              ><i class="bi bi-tiktok"></i> TikTok</a
+            >
+            <a
+              href="https://twitter.com/smkn4tasik"
+              target="_blank"
+              class="text-white d-block"
+              ><i class="bi bi-twitter"></i> Twitter</a
+            >
+          </div>
+
+          <div class="col-md-3">
+            <h5>Tautan</h5>
+            <ul class="list-unstyled">
+              <li><a href="#">Kemendikbud</a></li>
+              <li><a href="#">Provinsi Jabar</a></li>
+              <li><a href="#">Ruang GTK</a></li>
+            </ul>
+          </div>
+        </div>
+        <hr />
+        <p class="text-center mb-0">
+          &copy; 2025 SMKN 4 Tasikmalaya | Dibuat dengan Bootstrap oleh Tofan
+        </p>
+      </div>
+    </footer>
+    <script>
+      
+    </script>
+
+    <!-- Bootstrap JS -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/js/bootstrap.bundle.min.js"></script>
+    <!-- AOS JS -->
+    <script src="https://cdn.jsdelivr.net/npm/aos@2.3.4/dist/aos.js"></script>
+    <script>
+      AOS.init({
+        duration: 800,
+        once: true,
+      });
+    </script>
+  </body>
+</html>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js" integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI" crossorigin="anonymous"></script>
+  </body>
+</html>
